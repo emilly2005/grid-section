@@ -1,0 +1,138 @@
+:root {
+ --Purple-50: hsl(260, 100%, 95%);
+ --Purple-300: hsl(264, 82%, 80%);
+ --Purple-500: hsl(263, 55%, 52%);
+ --White: hsl(0, 0%, 100%);
+--Grey-100: hsl(214, 17%, 92%);
+--Grey-200: hsl(0, 0%, 81%);
+--Grey-400: hsl(224, 10%, 45%);
+--Grey-500: hsl(217, 19%, 35%);
+--Dark-blue: hsl(219, 29%, 14%);
+--Black: hsl(0, 0%, 7%);
+}
+
+@import url(https://fonts.google.com/specimen/Barlow+Semi+Condensed);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F5F5F5;
+    height: 100vh;
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    font-size: 13px;
+}
+
+.conteiner {
+  display: grid;
+  grid-template-columns: repeat(4,250px );
+  grid-template-rows: repeat(2, 300px);
+  gap: 20px;
+}
+
+.daniel {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--Purple-500);
+    padding: 20px;
+    grid-column: 1/3;
+    border-radius: 15px;
+    gap: 20px;
+    color: var(--Purple-50);
+    background-image: url(testimonials-grid-section-main/images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: 430px 10px;
+    background-size: 15%;
+}
+
+.jonathan {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--Grey-400);
+    padding: 20px;
+    grid-column: 3;
+    border-radius: 15px;
+    color: var(--Grey-200);
+}
+
+.jeanette {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--White);
+    padding: 20px;
+    grid-row: 2; 
+    color: var(--Grey-400);
+    border-radius: 15px;
+}
+
+.patrick {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--Dark-blue);
+    padding: 20px;
+    grid-row: 2;
+    grid-column: 2/4;
+    border-radius: 15px;
+    color: var(--Grey-200);
+}
+
+.kira {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--White);
+    padding: 20px;
+    grid-column: 4;
+    grid-row: 4/1;
+    border-radius: 15px;
+    color: var(--Grey-400);
+}
+
+img {
+    width: 40px;
+    border-radius: 50% ;
+    
+}
+
+.foto {
+    display: flex;
+    gap: 20px;    
+    align-items: center;
+}
+
+
+.foto-d {
+    border: 2px solid var(--Purple-300);
+}
+
+.foto-jo {
+    border: 2px solid var(--Grey-400);
+}
+
+.foto-p {
+    border: 2px solid var(--Purple-500);
+}
+
+.veri {
+    color: var(--Grey-100);
+}
+
+.p-branco {
+    color: var(--White);
+}
+
+@media screen and (max-width:1080px) {
+    .conteiner {
+       display: flex;
+       flex-direction: column;
+       align-items: center; 
+       max-width: 300px;
+    }
+}
